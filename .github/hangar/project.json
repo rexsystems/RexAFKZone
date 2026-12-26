@@ -1,0 +1,26 @@
+{
+  "name": "RexAFKZone",
+  "repo": "rexsystems/RexAFKZone",
+  "description": "AFK reward zones for Paper, Purpur, and Folia",
+  "category": "gameplay",
+  "keywords": [
+    "afk",
+    "rewards",
+    "zones",
+    "economy"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.21"
+  }
+}
